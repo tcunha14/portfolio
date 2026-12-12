@@ -14,7 +14,7 @@
             --text: #f1f3f2;
             --muted: #a4adae;
             --line: #30383b;
-            --accent: #d34b45;
+            --accent: #711313;
             --max: 1160px;
         }
 
@@ -545,6 +545,9 @@
                 }
 
                 // Atualiza o título da página.
+                const en = localStorage.getItem('lang') === 'en';
+if (en) ['title', 'summary', 'description', 'linkLabel']
+    .forEach(k => p[k] = p[k + 'En'] || p[k]);
                 document.title = p.title + ' | Tomás Cunha';
 
                 // Obtém as imagens da galeria.
@@ -562,12 +565,6 @@
 
                         <div>
                             <div>
-                            <h1>${esc(p.title)}</h1>
-
-                            <p class="muted">
-                                ${esc(p.summary || '')}
-                            </p>
-
                             <h1>${esc(p.title)}</h1>
 
                             <p class="muted">
@@ -599,7 +596,7 @@
                         <div class="cols">
 
                             <div>
-                                <h2>Sobre o projeto</h2>
+                                <h2>${en ? 'About the project' : 'Sobre o projeto'}</h2>
 
                                 <p class="muted" style="white-space:pre-wrap">
                                     ${esc(p.description || '')}
@@ -607,7 +604,7 @@
                             </div>
 
                             <aside class="info">
-                                <h3>Ferramentas e competências</h3>
+                                <h3>${en ? 'Tools and skills' : 'Ferramentas e competências'}</h3>
 
                                 <p class="muted">
                                     ${esc(p.tools || '')}

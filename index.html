@@ -436,7 +436,7 @@
 
             <div class="art">
                 <div class="shape"></div>
-                <small>3D DESIGN / ENGINEERING / PRINTING</small>
+                <small>CAD DESIGN / ENGINEERING / PRINTING</small>
             </div>
         </div>
 
@@ -670,6 +670,7 @@
 
         function setLanguage(language) {
             currentLanguage = language;
+            localStorage.setItem('lang', language)
             document.documentElement.lang = language;
 
             document.querySelectorAll('[data-i18n]').forEach(element => {
@@ -707,6 +708,8 @@
 
         document.getElementById('year').textContent =
             new Date().getFullYear();
+
+        if (localStorage.getItem('lang') === 'en') setLanguage('en');
     </script>
 
 </body>
