@@ -1,0 +1,144 @@
+{
+  "_ajuda": "Edita este ficheiro para mudar os projetos. Cada projeto é um bloco { ... } dentro de 'projects'. Para adicionar: copia um bloco, cola a seguir (com vírgula entre blocos) e muda o 'id' (único, sem espaços nem acentos). Para tirar: apaga o bloco ou põe 'visible': false. A ordem do ficheiro é a ordem no site. 'featured': true escolhe o modelo 3D do topo da página. Campos vazios ('' ou []) são ignorados. Os textos têm versão 'pt' e 'en'. Mais detalhes em LEIA-ME.md.",
+
+  "categories": {
+    "mecanismos": { "pt": "Mecanismos", "en": "Mechanisms" },
+    "funcional": { "pt": "Peças funcionais", "en": "Functional parts" },
+    "objetos": { "pt": "Objetos", "en": "Objects" }
+  },
+
+  "projects": [
+    {
+      "id": "carcaca",
+      "visible": true,
+      "featured": true,
+      "cat": "Modelação CAD",
+      "status": "done",
+      "year": "2026",
+      "title": { "pt": "Carcaça de uma Caixa de Velocidades", "en": "Gearbox housing" },
+      "text": {
+        "pt": "Carcaça de uma caixa de velocidades modelada em CAD. Para a realização deste modelo tive a peça original e desenhei a peça toda através de medidas tiradas por mim com diversos instrumentos de medição",
+        "en": "Gearbox housing modeled in CAD. To create this model, I used the original part and designed the entire component based on measurements I took myself using various measuring instruments."
+      },
+      "notes": { "pt": "", "en": "" },
+      "tools": ["Autodesk Inventor", "STL"],
+      "material": "",
+      "printTime": "",
+      "make": { "pt": "Modelo pronto para impressão 3D", "en": "Model ready for 3D printing" },
+      "images": [],
+      "model": "models/carcaca.stl",
+      "download": "",
+      "link": ""
+    },
+    {
+      "id": "carro-fio",
+      "visible": true,
+      "featured": false,
+      "cat": "mecanismos",
+      "status": "wip",
+      "year": "",
+      "title": { "pt": "Carro de puxar o fio", "en": "Pull-string car" },
+      "text": {
+        "pt": "Mecanismo com mola: puxas o fio, a mola armazena a energia e o carro anda sozinho.",
+        "en": "Spring mechanism: pull the string, the spring stores the energy and the car drives off on its own."
+      },
+      "notes": { "pt": "", "en": "" },
+      "tools": ["Autodesk Inventor"],
+      "material": "",
+      "printTime": "",
+      "make": { "pt": "Mola e mecanismo impressos", "en": "Printed mechanism with spring" },
+      "images": [],
+      "model": "",
+      "download": "",
+      "link": ""
+    },
+    {
+      "id": "cryptex",
+      "visible": true,
+      "featured": false,
+      "cat": "objetos",
+      "status": "",
+      "year": "",
+      "title": { "pt": "Cryptex", "en": "Cryptex" },
+      "text": {
+        "pt": "Cryptex modelado em Autodesk Inventor para imprimir em 3D.",
+        "en": "Cryptex modelled in Autodesk Inventor, designed to be 3D printed."
+      },
+      "notes": { "pt": "", "en": "" },
+      "tools": ["Autodesk Inventor"],
+      "material": "",
+      "printTime": "",
+      "make": { "pt": "Impressão 3D", "en": "3D printing" },
+      "images": [],
+      "model": "",
+      "download": "",
+      "link": ""
+    },
+    {
+      "id": "porta-chaves",
+      "visible": true,
+      "featured": false,
+      "cat": "objetos",
+      "status": "",
+      "year": "",
+      "title": { "pt": "Porta-chaves BMW E90", "en": "BMW E90 keychain" },
+      "text": {
+        "pt": "Porta-chaves 3D inspirado num BMW E90.",
+        "en": "3D keychain inspired by a BMW E90."
+      },
+      "notes": { "pt": "", "en": "" },
+      "tools": ["CAD", "Flashforge 5M Pro"],
+      "material": "",
+      "printTime": "",
+      "make": { "pt": "Impresso na Flashforge 5M Pro", "en": "Printed on the Flashforge 5M Pro" },
+      "images": [],
+      "model": "",
+      "download": "",
+      "link": ""
+    },
+    {
+      "id": "calha",
+      "visible": true,
+      "featured": false,
+      "cat": "funcional",
+      "status": "",
+      "year": "",
+      "title": { "pt": "Calha em C de 50 cm", "en": "50 cm C-channel" },
+      "text": {
+        "pt": "Peça funcional em forma de C com cerca de 50 cm, com cantos arredondados de 4 mm.",
+        "en": "Functional C-shaped part about 50 cm long, with 4 mm rounded edges."
+      },
+      "notes": { "pt": "", "en": "" },
+      "tools": ["Autodesk Inventor"],
+      "material": "",
+      "printTime": "",
+      "make": { "pt": "Modelação paramétrica", "en": "Parametric modelling" },
+      "images": [],
+      "model": "",
+      "download": "",
+      "link": ""
+    },
+    {
+      "id": "armario",
+      "visible": true,
+      "featured": false,
+      "cat": "funcional",
+      "status": "",
+      "year": "",
+      "title": { "pt": "Armário para a impressora", "en": "Printer cabinet" },
+      "text": {
+        "pt": "Armário em perfis de alumínio para a Flashforge 5M Pro, projetado de raiz.",
+        "en": "Aluminium-profile cabinet for the Flashforge 5M Pro, designed from scratch."
+      },
+      "notes": { "pt": "", "en": "" },
+      "tools": ["Perfis de alumínio", "Flashforge 5M Pro"],
+      "material": "",
+      "printTime": "",
+      "make": { "pt": "Montagem DIY", "en": "DIY assembly" },
+      "images": [],
+      "model": "",
+      "download": "",
+      "link": ""
+    }
+  ]
+}
