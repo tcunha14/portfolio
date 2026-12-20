@@ -9,7 +9,7 @@
 
   "projects": [
     {
-      "id": "carcaca",
+      "id": "Carcaca de Caixa de Velocidades",
       "visible": true,
       "featured": true,
       "cat": "Modelação CAD",
@@ -31,38 +31,38 @@
       "link": ""
     },
     {
-      "id": "carro-fio",
+      "id": "Caixa de Velocidades Planetária",
       "visible": true,
       "featured": false,
-      "cat": "mecanismos",
-      "status": "wip",
-      "year": "",
-      "title": { "pt": "Carro de puxar o fio", "en": "Pull-string car" },
+      "cat": "Mecanismos; Modelação CAD; Impressão 3D",
+      "status": "done",
+      "year": "2026",
+      "title": { "pt": "Caixa de Velocidades Planetária", "en": "Planetary Gearbox" },
       "text": {
-        "pt": "Mecanismo com mola: puxas o fio, a mola armazena a energia e o carro anda sozinho.",
-        "en": "Spring mechanism: pull the string, the spring stores the energy and the car drives off on its own."
+        "pt": "Caixa de Velocidades Planetária. Esta caixa de velocidades foi desenvolvida para demontração do funcionamento e para ensino. Este modelo foi todo modelado e por fim impresso. ",
+        "en": "Planetary Gearbox. This gearbox was developed for demonstration and educational purposes. The entire model was designed and subsequently 3D-printed."
       },
       "notes": { "pt": "", "en": "" },
       "tools": ["Autodesk Inventor"],
-      "material": "",
-      "printTime": "",
-      "make": { "pt": "Mola e mecanismo impressos", "en": "Printed mechanism with spring" },
+      "material": "PLA",
+      "printTime": "20 Horas",
+      "make": { "pt": "", "en": "" },
       "images": [],
       "model": "",
       "download": "",
-      "link": ""
+      "link": "https://makerworld.com/en/models/3340296-planetary-speed-reducer#profileId-3794801"
     },
     {
-      "id": "cryptex",
+      "id": "Cryptex",
       "visible": true,
       "featured": false,
-      "cat": "objetos",
-      "status": "",
-      "year": "",
+      "cat": "Mecanismos; Modelação CAD; Impressão 3D",
+      "status": "done",
+      "year": "2026",
       "title": { "pt": "Cryptex", "en": "Cryptex" },
       "text": {
-        "pt": "Cryptex modelado em Autodesk Inventor para imprimir em 3D.",
-        "en": "Cryptex modelled in Autodesk Inventor, designed to be 3D printed."
+        "pt": "Cryptex modelado em Autodesk Inventor para imprimir em 3D. Pensei como principal objetivo qualquer pessoa conseguir meter o código de 4 letras que quiser para puder ser mais seguro.",
+        "en": "Cryptex modeled in Autodesk Inventor for 3D printing. The main objective was to allow anyone to set a 4-letter code of their choice, making it more secure."
       },
       "notes": { "pt": "", "en": "" },
       "tools": ["Autodesk Inventor"],
